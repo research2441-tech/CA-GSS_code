@@ -1,0 +1,474 @@
+{
+ "alsubaei2024": {
+  "status": "VERIFIED",
+  "doi": "10.1109/access.2024.3351946",
+  "title": "Enhancing Phishing Detection: A Novel Hybrid Deep Learning Framework for Cybercrime Forensics",
+  "ieee": "F. S. Alsubaei, A. A. Almazroi, and N. Ayub, \"Enhancing Phishing Detection: A Novel Hybrid Deep Learning Framework for Cybercrime Forensics,\" IEEE Access, vol. 12, pp. 8373–8389, 2024, doi: 10.1109/access.2024.3351946.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "opara2024": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.eswa.2023.121183",
+  "title": "Look before you leap: Detecting phishing web pages by exploiting raw URL and HTML characteristics",
+  "ieee": "C. Opara, Y. Chen, and B. Wei, \"Look before you leap: Detecting phishing web pages by exploiting raw URL and HTML characteristics,\" Expert Systems with Applications, vol. 236, Art. no. 121183, Feb. 2024, doi: 10.1016/j.eswa.2023.121183.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "sahingoz2024": {
+  "status": "VERIFIED",
+  "doi": "10.1109/access.2024.3352629",
+  "title": "DEPHIDES: Deep Learning Based Phishing Detection System",
+  "ieee": "O. K. Sahingoz, E. BUBEr, and E. Kugu, \"DEPHIDES: Deep Learning Based Phishing Detection System,\" IEEE Access, vol. 12, pp. 8052–8070, 2024, doi: 10.1109/access.2024.3352629.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "asiri2024": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.cose.2024.103843",
+  "title": "PhishingRTDS: A real-time detection system for phishing attacks using a Deep Learning model",
+  "ieee": "S. Asiri, Y. Xiao, S. Alzahrani, and T. Li, \"PhishingRTDS: A real-time detection system for phishing attacks using a Deep Learning model,\" Computers &amp; Security, vol. 141, Art. no. 103843, Jun. 2024, doi: 10.1016/j.cose.2024.103843.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "dasguptta2024": {
+  "status": "VERIFIED",
+  "doi": "10.1007/s40745-022-00379-8",
+  "title": "Modeling Hybrid Feature-Based Phishing Websites Detection Using Machine Learning Techniques",
+  "ieee": "S. Das Guptta, K. T. Shahriar, H. Alqahtani, D. Alsalman, and I. H. Sarker, \"Modeling Hybrid Feature-Based Phishing Websites Detection Using Machine Learning Techniques,\" Annals of Data Science, vol. 11, no. 1, pp. 217–242, Feb. 2024, doi: 10.1007/s40745-022-00379-8.",
+  "year": 2022,
+  "type": "journal-article"
+ },
+ "albishri2024": {
+  "status": "VERIFIED",
+  "doi": "10.48084/etasr.8920",
+  "title": "A Comparative Analysis of Machine Learning Techniques for URL Phishing Detection",
+  "ieee": "A. A. Albishri and M. M. Dessouky, \"A Comparative Analysis of Machine Learning Techniques for URL Phishing Detection,\" Engineering, Technology &amp; Applied Science Research, vol. 14, no. 6, pp. 18495–18501, Dec. 2024, doi: 10.48084/etasr.8920.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "wang2024": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.eswa.2024.124120",
+  "title": "Phishing webpage detection based on global and local visual similarity",
+  "ieee": "M. Wang, L. Song, L. Li, Y. Zhu, and J. Li, \"Phishing webpage detection based on global and local visual similarity,\" Expert Systems with Applications, vol. 252, Art. no. 124120, Oct. 2024, doi: 10.1016/j.eswa.2024.124120.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "said2024": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.asej.2024.102643",
+  "title": "Detecting phishing websites through improving convolutional neural networks with Self-Attention mechanism",
+  "ieee": "Y. Said, A. A. Alsheikhy, H. Lahza, and T. Shawly, \"Detecting phishing websites through improving convolutional neural networks with Self-Attention mechanism,\" Ain Shams Engineering Journal, vol. 15, no. 4, Art. no. 102643, Apr. 2024, doi: 10.1016/j.asej.2024.102643.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "nanda2024": {
+  "status": "VERIFIED",
+  "doi": "10.1007/s11042-023-17993-0",
+  "title": "URL based phishing attack detection using BiLSTM-gated highway attention block convolutional neural network",
+  "ieee": "M. Nanda and S. Goel, \"URL based phishing attack detection using BiLSTM-gated highway attention block convolutional neural network,\" Multimedia Tools and Applications, vol. 83, no. 27, pp. 69345–69375, Jan. 2024, doi: 10.1007/s11042-023-17993-0.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "zhu2024": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.cose.2023.103561",
+  "title": "PDHF: Effective phishing detection model combining optimal artificial and automatic deep features",
+  "ieee": "E. Zhu, K. Cheng, Z. Zhang, and H. Wang, \"PDHF: Effective phishing detection model combining optimal artificial and automatic deep features,\" Computers &amp; Security, vol. 136, Art. no. 103561, Jan. 2024, doi: 10.1016/j.cose.2023.103561.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "yeasmin2026": {
+  "status": "VERIFIED",
+  "doi": "10.1186/s13635-025-00219-1",
+  "title": "EnLeM: ensemble learning-based model to detect phishing websites",
+  "ieee": "M. N. Yeasmin, M. A. R. Refat, B. C. Singh, Z. Alom, Z. Aung, and M. Azim, \"EnLeM: ensemble learning-based model to detect phishing websites,\" EURASIP Journal on Information Security, vol. 2026, no. 1, Art. no. 1, Dec. 2025, doi: 10.1186/s13635-025-00219-1.",
+  "year": 2025,
+  "type": "journal-article"
+ },
+ "barik2025": {
+  "status": "VERIFIED",
+  "doi": "10.1007/s41060-025-00728-9",
+  "title": "Web-based phishing URL detection model using deep learning optimization techniques",
+  "ieee": "K. Barik, S. Misra, and R. Mohan, \"Web-based phishing URL detection model using deep learning optimization techniques,\" International Journal of Data Science and Analytics, vol. 20, no. 5, pp. 4449–4471, Oct. 2025, doi: 10.1007/s41060-025-00728-9.",
+  "year": 2025,
+  "type": "journal-article"
+ },
+ "kulkarni2024": {
+  "status": "VERIFIED",
+  "doi": "10.1109/comsnets59351.2024.10427170",
+  "title": "Mitigating Bias in Machine Learning Models for Phishing Webpage Detection",
+  "ieee": "A. Kulkarni, V. Balachandran, D. M. Divakaran, and T. Das, \"Mitigating Bias in Machine Learning Models for Phishing Webpage Detection,\" in 2024 16th International Conference on COMmunication Systems &amp; NETworkS (COMSNETS), Jan. 2024, pp. 430–432, doi: 10.1109/comsnets59351.2024.10427170.",
+  "year": 2024,
+  "type": "proceedings-article"
+ },
+ "rehman2025": {
+  "status": "VERIFIED",
+  "doi": "10.3390/engproc2025107108",
+  "title": "Real-Time Phishing URL Detection Using Machine Learning",
+  "ieee": "A. U. Rehman, I. Imtiaz, S. Javaid, and M. Muslih, \"Real-Time Phishing URL Detection Using Machine Learning,\" in The 7th International Global Conference Series on ICT Integration in Technical Education &amp; Smart Society, Sep. 2025, pp. 108, doi: 10.3390/engproc2025107108.",
+  "year": 2025,
+  "type": "proceedings-article"
+ },
+ "zieni2023": {
+  "status": "VERIFIED",
+  "doi": "10.1109/access.2023.3247135",
+  "title": "Phishing or Not Phishing? A Survey on the Detection of Phishing Websites",
+  "ieee": "R. Zieni, L. Massari, and M. C. Calzarossa, \"Phishing or Not Phishing? A Survey on the Detection of Phishing Websites,\" IEEE Access, vol. 11, pp. 18499–18519, 2023, doi: 10.1109/access.2023.3247135.",
+  "year": 2023,
+  "type": "journal-article"
+ },
+ "tang2021": {
+  "status": "VERIFIED",
+  "doi": "10.3390/make3030034",
+  "title": "A Survey of Machine Learning-Based Solutions for Phishing Website Detection",
+  "ieee": "L. Tang and Q. H. Mahmoud, \"A Survey of Machine Learning-Based Solutions for Phishing Website Detection,\" Machine Learning and Knowledge Extraction, vol. 3, no. 3, pp. 672–694, Aug. 2021, doi: 10.3390/make3030034.",
+  "year": 2021,
+  "type": "journal-article"
+ },
+ "mohammad2014": {
+  "status": "VERIFIED",
+  "doi": "10.1007/s00521-013-1490-z",
+  "title": "Predicting phishing websites based on self-structuring neural network",
+  "ieee": "R. M. Mohammad, F. Thabtah, and L. McCluskey, \"Predicting phishing websites based on self-structuring neural network,\" Neural Computing and Applications, vol. 25, no. 2, pp. 443–458, Aug. 2014, doi: 10.1007/s00521-013-1490-z.",
+  "year": 2013,
+  "type": "journal-article"
+ },
+ "uci327": {
+  "status": "MANUAL",
+  "ieee": "R. Mohammad and L. McCluskey, \"Phishing Websites,\" UCI Machine Learning Repository, 2012, doi: 10.24432/C51W2X."
+ },
+ "hannousse2021": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.engappai.2021.104347",
+  "title": "Towards benchmark datasets for machine learning based website phishing detection: An experimental study",
+  "ieee": "A. Hannousse and S. Yahiouche, \"Towards benchmark datasets for machine learning based website phishing detection: An experimental study,\" Engineering Applications of Artificial Intelligence, vol. 104, Art. no. 104347, Sep. 2021, doi: 10.1016/j.engappai.2021.104347.",
+  "year": 2021,
+  "type": "journal-article"
+ },
+ "prasad2024": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.cose.2023.103545",
+  "title": "PhiUSIIL: A diverse security profile empowered phishing URL detection framework based on similarity index and incremental learning",
+  "ieee": "A. Prasad and S. Chandra, \"PhiUSIIL: A diverse security profile empowered phishing URL detection framework based on similarity index and incremental learning,\" Computers &amp; Security, vol. 136, Art. no. 103545, Jan. 2024, doi: 10.1016/j.cose.2023.103545.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "apruzzese2022": {
+  "status": "VERIFIED",
+  "doi": "10.1145/3564625.3567980",
+  "title": "SpacePhish: The Evasion-space of Adversarial Attacks against Phishing Website Detectors using Machine Learning",
+  "ieee": "G. Apruzzese, M. Conti, and Y. Yuan, \"SpacePhish: The Evasion-space of Adversarial Attacks against Phishing Website Detectors using Machine Learning,\" in Proceedings of the 38th Annual Computer Security Applications Conference, Dec. 2022, pp. 171–185, doi: 10.1145/3564625.3567980.",
+  "year": 2022,
+  "type": "proceedings-article"
+ },
+ "arp2024": {
+  "status": "VERIFIED",
+  "doi": "10.1145/3643456",
+  "title": "Pitfalls in Machine Learning for Computer Security",
+  "ieee": "D. Arp et al., \"Pitfalls in Machine Learning for Computer Security,\" Communications of the ACM, vol. 67, no. 11, pp. 104–112, Nov. 2024, doi: 10.1145/3643456.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "alsenani2023": {
+  "status": "VERIFIED",
+  "doi": "10.1007/s11042-023-15399-6",
+  "title": "Intelligent feature selection model based on particle swarm optimization to detect phishing websites",
+  "ieee": "T. R. Alsenani, S. I. Ayon, S. M. Yousuf, F. B. K. Anik, and M. E. S. Chowdhury, \"Intelligent feature selection model based on particle swarm optimization to detect phishing websites,\" Multimedia Tools and Applications, vol. 82, no. 29, pp. 44943–44975, Dec. 2023, doi: 10.1007/s11042-023-15399-6.",
+  "year": 2023,
+  "type": "journal-article"
+ },
+ "kocyigit2024": {
+  "status": "VERIFIED",
+  "doi": "10.3390/app14146081",
+  "title": "Enhanced Feature Selection Using Genetic Algorithm for Machine-Learning-Based Phishing URL Detection",
+  "ieee": "E. Kocyigit, M. Korkmaz, O. K. Sahingoz, and B. Diri, \"Enhanced Feature Selection Using Genetic Algorithm for Machine-Learning-Based Phishing URL Detection,\" Applied Sciences, vol. 14, no. 14, Art. no. 6081, Jul. 2024, doi: 10.3390/app14146081.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "minocha2022": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.compeleceng.2022.107689",
+  "title": "A novel phishing detection system using binary modified equilibrium optimizer for feature selection",
+  "ieee": "S. Minocha and B. Singh, \"A novel phishing detection system using binary modified equilibrium optimizer for feature selection,\" Computers and Electrical Engineering, vol. 98, Art. no. 107689, Mar. 2022, doi: 10.1016/j.compeleceng.2022.107689.",
+  "year": 2022,
+  "type": "journal-article"
+ },
+ "anupam2021": {
+  "status": "VERIFIED",
+  "doi": "10.1007/s11235-020-00739-w",
+  "title": "Phishing website detection using support vector machines and nature-inspired optimization algorithms",
+  "ieee": "S. Anupam and A. K. Kar, \"Phishing website detection using support vector machines and nature-inspired optimization algorithms,\" Telecommunication Systems, vol. 76, no. 1, pp. 17–32, Jan. 2021, doi: 10.1007/s11235-020-00739-w.",
+  "year": 2020,
+  "type": "journal-article"
+ },
+ "kilic2025": {
+  "status": "VERIFIED",
+  "doi": "10.1002/cpe.70326",
+  "title": "Enhanced Phishing Website Detection Through Effective Feature Selection With Time‐Varying Mirrored S‐Shaped Transfer Function",
+  "ieee": "F. Kılıç, K. Erdi, and M. Aktaş, \"Enhanced Phishing Website Detection Through Effective Feature Selection With Time‐Varying Mirrored S‐Shaped Transfer Function,\" Concurrency and Computation: Practice and Experience, vol. 37, no. 25-26, Art. no. e70326, Nov. 2025, doi: 10.1002/cpe.70326.",
+  "year": 2025,
+  "type": "journal-article"
+ },
+ "kennedy1997": {
+  "status": "VERIFIED",
+  "doi": "10.1109/icsmc.1997.637339",
+  "title": "A discrete binary version of the particle swarm algorithm",
+  "ieee": "J. Kennedy and R. C. Eberhart, \"A discrete binary version of the particle swarm algorithm,\" in 1997 IEEE International Conference on Systems, Man, and Cybernetics. Computational Cybernetics and Simulation, None, pp. 4104–4108, doi: 10.1109/icsmc.1997.637339.",
+  "year": null,
+  "type": "proceedings-article"
+ },
+ "bansal2014": {
+  "status": "VERIFIED",
+  "doi": "10.1007/s12293-013-0128-0",
+  "title": "Spider Monkey Optimization algorithm for numerical optimization",
+  "ieee": "J. C. Bansal, H. Sharma, S. S. Jadon, and M. Clerc, \"Spider Monkey Optimization algorithm for numerical optimization,\" Memetic Computing, vol. 6, no. 1, pp. 31–47, Mar. 2014, doi: 10.1007/s12293-013-0128-0.",
+  "year": 2014,
+  "type": "journal-article"
+ },
+ "han2002": {
+  "status": "VERIFIED",
+  "doi": "10.1109/tevc.2002.804320",
+  "title": "Quantum-inspired evolutionary algorithm for a class of combinatorial optimization",
+  "ieee": "Kuk-Hyun Han and Jong-Hwan Kim, \"Quantum-inspired evolutionary algorithm for a class of combinatorial optimization,\" IEEE Transactions on Evolutionary Computation, vol. 6, no. 6, pp. 580–593, Dec. 2002, doi: 10.1109/tevc.2002.804320.",
+  "year": 2002,
+  "type": "journal-article"
+ },
+ "wolpert1997": {
+  "status": "VERIFIED",
+  "doi": "10.1109/4235.585893",
+  "title": "No free lunch theorems for optimization",
+  "ieee": "D. H. Wolpert and W. G. Macready, \"No free lunch theorems for optimization,\" IEEE Transactions on Evolutionary Computation, vol. 1, no. 1, pp. 67–82, Apr. 1997, doi: 10.1109/4235.585893.",
+  "year": 1997,
+  "type": "journal-article"
+ },
+ "kumari2024": {
+  "status": "VERIFIED",
+  "doi": "10.1038/s41598-024-68342-6",
+  "title": "Optimizing neural networks using spider monkey optimization algorithm for intrusion detection system",
+  "ieee": "D. Kumari, A. Sinha, S. Dutta, and P. Pranav, \"Optimizing neural networks using spider monkey optimization algorithm for intrusion detection system,\" Scientific Reports, vol. 14, no. 1, Art. no. 17196, Jul. 2024, doi: 10.1038/s41598-024-68342-6.",
+  "year": 2024,
+  "type": "journal-article"
+ },
+ "ethala2022": {
+  "status": "VERIFIED",
+  "doi": "10.3390/s22218566",
+  "title": "A Hybrid Spider Monkey and Hierarchical Particle Swarm Optimization Approach for Intrusion Detection on Internet of Things",
+  "ieee": "S. Ethala and A. Kumarappan, \"A Hybrid Spider Monkey and Hierarchical Particle Swarm Optimization Approach for Intrusion Detection on Internet of Things,\" Sensors, vol. 22, no. 21, Art. no. 8566, Nov. 2022, doi: 10.3390/s22218566.",
+  "year": 2022,
+  "type": "journal-article"
+ },
+ "xue2016": {
+  "status": "VERIFIED",
+  "doi": "10.1109/tevc.2015.2504420",
+  "title": "A Survey on Evolutionary Computation Approaches to Feature Selection",
+  "ieee": "B. Xue, M. Zhang, W. N. Browne, and X. Yao, \"A Survey on Evolutionary Computation Approaches to Feature Selection,\" IEEE Transactions on Evolutionary Computation, vol. 20, no. 4, pp. 606–626, Aug. 2016, doi: 10.1109/tevc.2015.2504420.",
+  "year": 2016,
+  "type": "journal-article"
+ },
+ "kohavi1997": {
+  "status": "VERIFIED",
+  "doi": "10.1016/s0004-3702(97)00043-x",
+  "title": "Wrappers for feature subset selection",
+  "ieee": "R. Kohavi and G. H. John, \"Wrappers for feature subset selection,\" Artificial Intelligence, vol. 97, no. 1-2, pp. 273–324, Dec. 1997, doi: 10.1016/s0004-3702(97)00043-x.",
+  "year": 1997,
+  "type": "journal-article"
+ },
+ "barshandeh2026": {
+  "status": "VERIFIED",
+  "doi": "10.1007/s10462-026-11529-2",
+  "title": "Gray langurs optimizer: a multi-group bio-inspired optimization algorithm",
+  "ieee": "S. Barshandeh et al., \"Gray langurs optimizer: a multi-group bio-inspired optimization algorithm,\" Artificial Intelligence Review, vol. 59, no. 7, Art. no. 166, Apr. 2026, doi: 10.1007/s10462-026-11529-2.",
+  "year": 2026,
+  "type": "journal-article"
+ },
+ "eid2026": {
+  "status": "VERIFIED",
+  "doi": "10.1007/s00521-026-11964-w",
+  "title": "Renewable energy consumption forecasting using the Swordfish movement optimization algorithm (SMOA) for feature selection and hyperparameter tuning",
+  "ieee": "M. M. Eid, \"Renewable energy consumption forecasting using the Swordfish movement optimization algorithm (SMOA) for feature selection and hyperparameter tuning,\" Neural Computing and Applications, vol. 38, no. 11, Art. no. 446, Jun. 2026, doi: 10.1007/s00521-026-11964-w.",
+  "year": 2026,
+  "type": "journal-article"
+ },
+ "bischl2023": {
+  "status": "VERIFIED",
+  "doi": "10.1002/widm.1484",
+  "title": "Hyperparameter optimization: Foundations, algorithms, best practices, and open challenges",
+  "ieee": "B. Bischl et al., \"Hyperparameter optimization: Foundations, algorithms, best practices, and open challenges,\" WIREs Data Mining and Knowledge Discovery, vol. 13, no. 2, Art. no. e1484, Mar. 2023, doi: 10.1002/widm.1484.",
+  "year": 2023,
+  "type": "journal-article"
+ },
+ "turney1995": {
+  "status": "VERIFIED",
+  "doi": "10.1613/jair.120",
+  "title": "Cost-Sensitive Classification: Empirical Evaluation of a Hybrid    Genetic Decision Tree Induction Algorithm",
+  "ieee": "P. D. Turney, \"Cost-Sensitive Classification: Empirical Evaluation of a Hybrid    Genetic Decision Tree Induction Algorithm,\" Journal of Artificial Intelligence Research, vol. 2, pp. 369–409, Mar. 1995, doi: 10.1613/jair.120.",
+  "year": 1995,
+  "type": "journal-article"
+ },
+ "janisch2019": {
+  "status": "VERIFIED",
+  "doi": "10.1609/aaai.v33i01.33013959",
+  "title": "Classification with Costly Features Using Deep Reinforcement Learning",
+  "ieee": "J. Janisch, T. Pevný, and V. Lisý, \"Classification with Costly Features Using Deep Reinforcement Learning,\" Proceedings of the AAAI Conference on Artificial Intelligence, vol. 33, no. 01, pp. 3959–3966, Jul. 2019, doi: 10.1609/aaai.v33i01.33013959.",
+  "year": 2019,
+  "type": "journal-article"
+ },
+ "bolon2014": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.patcog.2014.01.008",
+  "title": "A framework for cost-based feature selection",
+  "ieee": "V. Bolón-Canedo, I. Porto-Díaz, N. Sánchez-Maroño, and A. Alonso-Betanzos, \"A framework for cost-based feature selection,\" Pattern Recognition, vol. 47, no. 7, pp. 2481–2489, Jul. 2014, doi: 10.1016/j.patcog.2014.01.008.",
+  "year": 2014,
+  "type": "journal-article"
+ },
+ "chen2016": {
+  "status": "VERIFIED",
+  "doi": "10.1145/2939672.2939785",
+  "title": "XGBoost",
+  "ieee": "T. Chen and C. Guestrin, \"XGBoost,\" in Proceedings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, Aug. 2016, pp. 785–794, doi: 10.1145/2939672.2939785.",
+  "year": 2016,
+  "type": "proceedings-article"
+ },
+ "kaufman2012": {
+  "status": "VERIFIED",
+  "doi": "10.1145/2382577.2382579",
+  "title": "Leakage in data mining",
+  "ieee": "S. Kaufman, S. Rosset, C. Perlich, and O. Stitelman, \"Leakage in data mining,\" ACM Transactions on Knowledge Discovery from Data, vol. 6, no. 4, pp. 1–21, Dec. 2012, doi: 10.1145/2382577.2382579.",
+  "year": 2012,
+  "type": "journal-article"
+ },
+ "kapoor2023": {
+  "status": "VERIFIED",
+  "doi": "10.1016/j.patter.2023.100804",
+  "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+  "ieee": "S. Kapoor and A. Narayanan, \"Leakage and the reproducibility crisis in machine-learning-based science,\" Patterns, vol. 4, no. 9, Art. no. 100804, Sep. 2023, doi: 10.1016/j.patter.2023.100804.",
+  "year": 2023,
+  "type": "journal-article"
+ },
+ "allamanis2019": {
+  "status": "VERIFIED",
+  "doi": "10.1145/3359591.3359735",
+  "title": "The adverse effects of code duplication in machine learning models of code",
+  "ieee": "M. Allamanis, \"The adverse effects of code duplication in machine learning models of code,\" in Proceedings of the 2019 ACM SIGPLAN International Symposium on New Ideas, New Paradigms, and Reflections on Programming and Software, Oct. 2019, pp. 143–153, doi: 10.1145/3359591.3359735.",
+  "year": 2019,
+  "type": "proceedings-article"
+ },
+ "varma2006": {
+  "status": "VERIFIED",
+  "doi": "10.1186/1471-2105-7-91",
+  "title": "Bias in error estimation when using cross-validation for model selection",
+  "ieee": "S. Varma and R. Simon, \"Bias in error estimation when using cross-validation for model selection,\" BMC Bioinformatics, vol. 7, no. 1, Art. no. 91, Dec. 2006, doi: 10.1186/1471-2105-7-91.",
+  "year": 2006,
+  "type": "journal-article"
+ },
+ "nadeau2003": {
+  "status": "VERIFIED",
+  "doi": "10.1023/a:1024068626366",
+  "title": "Inference for the Generalization Error",
+  "ieee": "C. Nadeau and Y. Bengio, \"Inference for the Generalization Error,\" Machine Learning, vol. 52, no. 3, pp. 239–281, Sep. 2003, doi: 10.1023/a:1024068626366.",
+  "year": 2003,
+  "type": "journal-article"
+ },
+ "dietterich1998": {
+  "status": "VERIFIED",
+  "doi": "10.1162/089976698300017197",
+  "title": "Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms",
+  "ieee": "T. G. Dietterich, \"Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms,\" Neural Computation, vol. 10, no. 7, pp. 1895–1923, Oct. 1998, doi: 10.1162/089976698300017197.",
+  "year": 1998,
+  "type": "journal-article"
+ },
+ "lakens2017": {
+  "status": "VERIFIED",
+  "doi": "10.1177/1948550617697177",
+  "title": "Equivalence Tests",
+  "ieee": "D. Lakens, \"Equivalence Tests,\" Social Psychological and Personality Science, vol. 8, no. 4, pp. 355–362, May 2017, doi: 10.1177/1948550617697177.",
+  "year": 2017,
+  "type": "journal-article"
+ },
+ "chicco2020": {
+  "status": "VERIFIED",
+  "doi": "10.1186/s12864-019-6413-7",
+  "title": "The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation",
+  "ieee": "D. Chicco and G. Jurman, \"The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation,\" BMC Genomics, vol. 21, no. 1, Art. no. 6, Dec. 2020, doi: 10.1186/s12864-019-6413-7.",
+  "year": 2020,
+  "type": "journal-article"
+ },
+ "saito2015": {
+  "status": "VERIFIED",
+  "doi": "10.1371/journal.pone.0118432",
+  "title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+  "ieee": "T. Saito and M. Rehmsmeier, \"The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets,\" PLOS ONE, vol. 10, no. 3, Art. no. e0118432, Mar. 2015, doi: 10.1371/journal.pone.0118432.",
+  "year": 2015,
+  "type": "journal-article"
+ },
+ "kraskov2004": {
+  "status": "VERIFIED",
+  "doi": "10.1103/physreve.69.066138",
+  "title": "Estimating mutual information",
+  "ieee": "A. Kraskov, H. Stögbauer, and P. Grassberger, \"Estimating mutual information,\" Physical Review E, vol. 69, no. 6, Art. no. 066138, Jun. 2004, doi: 10.1103/physreve.69.066138.",
+  "year": 2004,
+  "type": "journal-article"
+ },
+ "ross2014": {
+  "status": "VERIFIED",
+  "doi": "10.1371/journal.pone.0087357",
+  "title": "Mutual Information between Discrete and Continuous Data Sets",
+  "ieee": "B. C. Ross, \"Mutual Information between Discrete and Continuous Data Sets,\" PLoS ONE, vol. 9, no. 2, Art. no. e87357, Feb. 2014, doi: 10.1371/journal.pone.0087357.",
+  "year": 2014,
+  "type": "journal-article"
+ },
+ "gama2014": {
+  "status": "VERIFIED",
+  "doi": "10.1145/2523813",
+  "title": "A survey on concept drift adaptation",
+  "ieee": "J. Gama, I. Žliobaitė, A. Bifet, M. Pechenizkiy, and A. Bouchachia, \"A survey on concept drift adaptation,\" ACM Computing Surveys, vol. 46, no. 4, pp. 1–37, Apr. 2014, doi: 10.1145/2523813.",
+  "year": 2014,
+  "type": "journal-article"
+ },
+ "frenay2014": {
+  "status": "VERIFIED",
+  "doi": "10.1109/tnnls.2013.2292894",
+  "title": "Classification in the Presence of Label Noise: A Survey",
+  "ieee": "B. Frenay and M. Verleysen, \"Classification in the Presence of Label Noise: A Survey,\" IEEE Transactions on Neural Networks and Learning Systems, vol. 25, no. 5, pp. 845–869, May 2014, doi: 10.1109/tnnls.2013.2292894.",
+  "year": 2014,
+  "type": "journal-article"
+ },
+ "ullah2025": {
+  "status": "VERIFIED",
+  "doi": "10.1109/jiot.2025.3528117",
+  "title": "Privacy-Aware Secure Data Auditing for Cloud-Based Intelligence of Things Environment",
+  "ieee": "F. Ullah et al., \"Privacy-Aware Secure Data Auditing for Cloud-Based Intelligence of Things Environment,\" IEEE Internet of Things Journal, vol. 12, no. 11, pp. 15288–15303, Jun. 2025, doi: 10.1109/jiot.2025.3528117.",
+  "year": 2025,
+  "type": "journal-article"
+ },
+ "prokhorenkova2018": {
+  "status": "MANUAL",
+  "ieee": "L. Prokhorenkova, G. Gusev, A. Vorobev, A. V. Dorogush, and A. Gulin, \"CatBoost: Unbiased boosting with categorical features,\" in Proc. Adv. Neural Inf. Process. Syst. (NeurIPS), vol. 31, 2018, pp. 6638–6648."
+ },
+ "ke2017": {
+  "status": "MANUAL",
+  "ieee": "G. Ke, Q. Meng, T. Finley, T. Wang, W. Chen, W. Ma, Q. Ye, and T.-Y. Liu, \"LightGBM: A highly efficient gradient boosting decision tree,\" in Proc. Adv. Neural Inf. Process. Syst. (NIPS), vol. 30, 2017, pp. 3146–3154."
+ },
+ "demsar2006": {
+  "status": "MANUAL",
+  "ieee": "J. Demšar, \"Statistical comparisons of classifiers over multiple data sets,\" J. Mach. Learn. Res., vol. 7, pp. 1–30, 2006."
+ },
+ "holm1979": {
+  "status": "MANUAL",
+  "ieee": "S. Holm, \"A simple sequentially rejective multiple test procedure,\" Scand. J. Statist., vol. 6, no. 2, pp. 65–70, 1979."
+ },
+ "bergstra2012": {
+  "status": "MANUAL",
+  "ieee": "J. Bergstra and Y. Bengio, \"Random search for hyper-parameter optimization,\" J. Mach. Learn. Res., vol. 13, pp. 281–305, 2012."
+ },
+ "cawley2010": {
+  "status": "MANUAL",
+  "ieee": "G. C. Cawley and N. L. C. Talbot, \"On over-fitting in model selection and subsequent selection bias in performance evaluation,\" J. Mach. Learn. Res., vol. 11, pp. 2079–2107, 2010."
+ },
+ "probst2019": {
+  "status": "MANUAL",
+  "ieee": "P. Probst, A.-L. Boulesteix, and B. Bischl, \"Tunability: Importance of hyperparameters of machine learning algorithms,\" J. Mach. Learn. Res., vol. 20, no. 53, pp. 1–32, 2019."
+ }
+}
